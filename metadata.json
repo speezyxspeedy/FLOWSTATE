@@ -1,0 +1,6 @@
+{
+  "name": "FLOWSTATE",
+  "description": "Real-Time Background Job & Queue Intelligence Platform — Understand every job. Trace every failure. Control every queue.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
